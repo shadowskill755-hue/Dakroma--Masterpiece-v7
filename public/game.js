@@ -2,10 +2,7 @@
    DAKROMA MASTER PIECE v7 — CYBER HILL RACING
    ═══════════════════════════════════════════════ */
 
-const SOCKET_URL =
-  window.location.hostname==='localhost'||window.location.hostname==='127.0.0.1'
-    ? undefined : 'https://YOUR-RENDER-BACKEND.onrender.com';
-
+const SOCKET_URL = undefined;
 const socket = io(SOCKET_URL,{
   reconnection:true,reconnectionAttempts:Infinity,
   reconnectionDelay:1000,timeout:20000
